@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://formal-forms-390136.framer.app/sitemap.xml
